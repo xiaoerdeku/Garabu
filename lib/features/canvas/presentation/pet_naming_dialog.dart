@@ -16,7 +16,7 @@ class PetNamingDialog extends StatefulWidget {
 }
 
 class _PetNamingDialogState extends State<PetNamingDialog> {
-  final _nameController = TextEditingController();
+  final _nameController = TextEditingController(text: '李淑雅');
   final _formKey = GlobalKey<FormState>();
 
   @override
@@ -101,7 +101,7 @@ class _PetNamingDialogState extends State<PetNamingDialog> {
                         color: GarabuTheme.deepEspresso,
                       ),
                       decoration: const InputDecoration(
-                        hintText: 'Ej. Garabito, Pelusa...',
+                        hintText: '李淑雅',
                       ),
                       validator: (value) {
                         if (value == null || value.trim().isEmpty) {
